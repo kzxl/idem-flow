@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0;net9.0</TargetFrameworks>
+    <PackageId>IdemFlow.SqlServer</PackageId>
+    <Description>SQL Server 2012+ atomic idempotency store with race-safe reservation and chunked TTL purge using plain ADO.NET.</Description>
+    <PackageTags>idempotency;sqlserver;adonet;replay;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IdemFlow.Abstractions\IdemFlow.Abstractions.csproj" />
+    <ProjectReference Include="..\IdemFlow.Core\IdemFlow.Core.csproj" />
+    <PackageReference Include="Microsoft.Data.SqlClient" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IdemFlow.UnitTests" />
+  </ItemGroup>
+</Project>

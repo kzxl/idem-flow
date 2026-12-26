@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0;net9.0</TargetFrameworks>
+    <PackageId>IdemFlow.Core</PackageId>
+    <Description>SHA-256 request fingerprinting, scoped key hashing, in-memory store, and OpenTelemetry diagnostics for IdemFlow.</Description>
+    <PackageTags>idempotency;fingerprint;sha256;telemetry;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IdemFlow.Abstractions\IdemFlow.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

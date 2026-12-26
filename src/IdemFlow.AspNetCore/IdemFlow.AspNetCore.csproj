@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+    <PackageId>IdemFlow.AspNetCore</PackageId>
+    <Description>ASP.NET Core Idempotency-Key middleware, Minimal API endpoint filter, response capture, and TTL prune worker.</Description>
+    <PackageTags>idempotency;aspnetcore;middleware;minimal-api;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\IdemFlow.Abstractions\IdemFlow.Abstractions.csproj" />
+    <ProjectReference Include="..\IdemFlow.Core\IdemFlow.Core.csproj" />
+    <ProjectReference Include="..\IdemFlow.SqlServer\IdemFlow.SqlServer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IdemFlow.UnitTests" />
+  </ItemGroup>
+</Project>

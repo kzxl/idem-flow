@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IdemFlow.Abstractions/IdemFlow.Abstractions.csproj" />
+    <Project Path="src/IdemFlow.Core/IdemFlow.Core.csproj" />
+    <Project Path="src/IdemFlow.SqlServer/IdemFlow.SqlServer.csproj" />
+    <Project Path="src/IdemFlow.AspNetCore/IdemFlow.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IdemFlow.UnitTests/IdemFlow.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/IdemFlow.Sample/IdemFlow.Sample.csproj" />
+  </Folder>
+</Solution>
